@@ -1,0 +1,25 @@
+Responsive CV 
+is a single-page résumé website 
+built with semantic HTML and modern CSS. 
+It features a grid layout (header, sidebar, main), 
+a light/dark theme powered by CSS variables, 
+and a small JavaScript toggle that remembers the user’s choice with localStorage.
+
+Inline SVG icons follow the text color, and dedicated print styles make the page export cleanly to PDF.
+
+-------------------------------------
+Responsive CV 
+هو موقع ويب للسيرة الذاتية من صفحة واحدة 
+تم إنشاؤه باستخدام HTML الدلالي وCSS الحديث. 
+ويتميز بتصميم شبكي (رأس الصفحة، الشريط الجانبي، الجزء الرئيسي)، 
+وسمة فاتحة/داكنة مدعومة بمتغيرات CSS، 
+وزر تبديل صغير يعمل بـJavaScript ويحفظ اختيار المستخدم باستخدام localStorage.
+
+تتبع أيقونات SVG المضمنة لون النص، وتتيح أنماط الطباعة المخصصة تصدير الصفحة بشكل واضح إلى ملف PDF.
+ويتميز بتصميم شبكي (رأس الصفحة، الشريط الجانبي، الجزء الرئيسي)،
+وسمة فاتحة/داكنة مدعومة بمتغيرات CSS،
+وزر تبديل صغير يعمل بـ JavaScript يتذكر اختيار المستخدم باستخدام localStorage.
+
+تتبع أيقونات SVG المضمنة لون النص، وتتيح أنماط الطباعة المخصصة تصدير الصفحة بشكل نظيف إلى PDF.
+
+Translated with DeepL.com (free version)
